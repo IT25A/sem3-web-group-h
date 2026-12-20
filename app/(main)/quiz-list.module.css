@@ -1,0 +1,83 @@
+/* Cards of the public quizzes and of the own quizzes. */
+.link {
+    display: block;
+    margin: 0;
+    text-decoration: none;
+}
+
+.quizCard, .ownCard .link {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+}
+
+.quizCard {
+    padding: 1.35rem 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 22px rgb(0 0 0 / 12%);
+    transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+    margin: 0 0 1rem;
+}
+
+.link:hover .quizCard, .quizCard:hover {
+    transform: translateY(-2px);
+    border-color: rgb(79 186 214 / 65%);
+    background: #205b4d;
+}
+
+.quizCard h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.quizCard p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.quizCard > span, .link > span {
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+.quizCard .action {
+    margin-top: 0.35rem;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* Own quizzes: delete at the top right, "Quiz starten" in its own row. */
+.ownCard {
+    position: relative;
+}
+
+.ownCard .link {
+    width: 100%;
+}
+
+.ownCard h3 {
+    padding-right: 9rem;
+    overflow-wrap: anywhere;
+}
+
+.deleteButton {
+    position: absolute;
+    top: 0.9rem;
+    right: 1.5rem;
+}
+
+/* Link that looks like a button, shown if the user has no quizzes yet. */
+.createLink {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border-radius: 0.55rem;
+    background: var(--accent);
+    color: var(--on-accent);
+    font-weight: 680;
+    text-decoration: none;
+}
+
+.createLink:hover {
+    background: var(--accent-hover);
+}

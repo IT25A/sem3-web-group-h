@@ -1,0 +1,46 @@
+/* Login and sign-up: card with a switch above the form. */
+.auth {
+    max-width: 28rem;
+    padding: 1.5rem;
+}
+
+.auth h1 {
+    margin: 1.5rem 0 0;
+    text-align: center;
+}
+
+.auth form {
+    margin: 1.25rem 0 0;
+}
+
+.auth [role="alert"] {
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.switch {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    border-radius: 0.75rem;
+    background: rgb(7 37 31 / 55%);
+}
+
+.switch a {
+    padding: 0.6rem;
+    border-radius: 0.55rem;
+    color: var(--muted);
+    font-weight: 650;
+    text-align: center;
+    text-decoration: none;
+}
+
+.switch a:hover {
+    color: var(--foreground);
+}
+
+.switch a[aria-current="page"] {
+    background: var(--accent);
+    color: var(--on-accent);
+}

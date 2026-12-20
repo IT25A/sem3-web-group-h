@@ -1,0 +1,103 @@
+/* Header with brand and navigation, visible on every page. */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    width: 100%;
+    min-height: 88px;
+    padding: 0.8rem clamp(1rem, 4vw, 3.5rem);
+    background: #0b2d27;
+    border-bottom: 1px solid rgb(79 186 214 / 24%);
+    box-shadow: 0 8px 24px rgb(0 0 0 / 18%);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 4rem);
+    min-width: 0;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    text-decoration: none;
+    line-height: 1.05;
+}
+
+.brandTitle {
+    width: 0;
+    min-width: 100%;
+    height: auto;
+    fill: currentColor;
+    font-size: 100px;
+    font-weight: 850;
+    letter-spacing: -0.07em;
+}
+
+.brandSubtitle {
+    margin-top: 0.35rem;
+    color: #a9c9bf;
+    font-size: 0.72rem;
+    letter-spacing: 0.025em;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.link {
+    padding: 0.65rem 0.85rem;
+    border-radius: 0.55rem;
+    color: #d7e9e2;
+    font-size: 0.94rem;
+    font-weight: 550;
+    text-decoration: none;
+    transition: background 150ms ease, color 150ms ease;
+}
+
+.link:hover {
+    background: rgb(255 255 255 / 8%);
+    color: #fff;
+}
+
+@media (max-width: 760px) {
+    .header {
+        align-items: flex-start;
+        gap: 0.8rem;
+        padding: 0.8rem 1rem;
+    }
+
+    .nav {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.6rem;
+    }
+
+    .links {
+        gap: 0.1rem;
+    }
+
+    .link {
+        padding: 0.5rem 0.55rem;
+        font-size: 0.84rem;
+    }
+}
+
+@media (max-width: 440px) {
+    .header {
+        flex-direction: column;
+    }
+
+    .nav {
+        width: 100%;
+    }
+}

@@ -1,0 +1,41 @@
+/* Login and logout button in the header. */
+.button {
+    border: 0;
+    border-radius: 0.6rem;
+    padding: 0.72rem 1.1rem;
+    background: var(--accent);
+    color: var(--on-accent);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 150ms ease, transform 150ms ease;
+}
+
+.button:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+}
+
+.logout {
+    background: var(--danger);
+    color: #fff;
+}
+
+.logout:hover {
+    background: var(--danger-hover);
+}
+
+@media (max-width: 760px) {
+    .button {
+        margin-top: 0.25rem;
+        padding: 0.6rem 0.75rem;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 440px) {
+    .button {
+        align-self: flex-end;
+        margin-top: -0.2rem;
+    }
+}

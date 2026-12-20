@@ -1,0 +1,151 @@
+/* Question and answers form one shared, focused area. */
+.question h1 {
+    margin-bottom: 1rem;
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.questionText {
+    margin: 0 0 1.6rem;
+    color: var(--foreground);
+    font-size: clamp(1.35rem, 3.5vw, 1.8rem);
+    font-weight: 750;
+    line-height: 1.35;
+}
+
+.answerForm {
+    max-width: none;
+    margin: 0;
+    gap: 1.2rem;
+}
+
+.answers {
+    display: grid;
+    gap: 0.7rem;
+}
+
+.answer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    background: rgb(7 37 31 / 35%);
+    cursor: pointer;
+    transition: background 150ms ease, border-color 150ms ease;
+}
+
+.answer:hover, .answer.isSelected {
+    border-color: rgb(79 186 214 / 75%);
+    background: rgb(79 186 214 / 12%);
+}
+
+.answer input {
+    width: 1.05rem;
+    height: 1.05rem;
+    flex: 0 0 auto;
+    accent-color: var(--accent);
+}
+
+.answer span {
+    color: var(--foreground);
+    font-weight: 500;
+}
+
+/* Space before the next heading. */
+.shareActions {
+    margin-bottom: 2rem;
+}
+
+/* Podium for the first three places, the other results stay a list. */
+.podium {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: clamp(0.45rem, 2vw, 1rem);
+    min-height: 15rem;
+    margin: 1rem 0 1.5rem;
+    padding: 1.25rem 0.5rem 0;
+}
+
+.place {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.35rem;
+    min-width: 0;
+    text-align: center;
+}
+
+.place strong, .place > span:not(.step) {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 4.2rem;
+    margin-top: 0.35rem;
+    border-radius: 0.65rem 0.65rem 0 0;
+    color: #17211d;
+    font-size: 1.45rem;
+    font-weight: 850;
+    box-shadow: inset 0 1px rgb(255 255 255 / 35%);
+}
+
+.place1 .step {
+    min-height: 7rem;
+    background: linear-gradient(145deg, #ffe58a, #c99a24);
+}
+
+.place2 .step {
+    min-height: 5.4rem;
+    background: linear-gradient(145deg, #f1f4f5, #9da9b0);
+}
+
+.place3 .step {
+    background: linear-gradient(145deg, #e8ad7b, #a85e35);
+}
+
+.ranking {
+    display: grid;
+    gap: 0.55rem;
+    margin: 0 0 1.5rem;
+    padding-left: 2.4rem;
+}
+
+.ranking li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.7rem;
+    background: rgb(7 37 31 / 30%);
+}
+
+.userName {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    .ranking li {
+        grid-template-columns: minmax(0, 1fr) auto;
+    }
+
+    .score {
+        grid-column: 1 / -1;
+    }
+
+    .place strong, .place > span:not(.step) {
+        font-size: 0.85rem;
+    }
+}
